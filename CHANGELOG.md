@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.3.0](https://github.com/addmargins/oxlint-config/compare/v0.2.0...v0.3.0) (2026-12-01)
+
+
+### ⚠ BREAKING CHANGES
+
+* **deps:** bump @nkzw/oxlint-config to 4.1.0, remove @nkzw/ensure-relay-types ([#9](https://github.com/addmargins/oxlint-config/issues/9))
+
+### Features
+
+* **deps:** bump @nkzw/oxlint-config to 4.1.0, remove @nkzw/ensure-relay-types ([#9](https://github.com/addmargins/oxlint-config/issues/9)) ([d2afde3](https://github.com/addmargins/oxlint-config/commit/d2afde3c0dbe0f1313cde0cfbfec07a115326e26))
+
 ## [0.2.0](https://github.com/addmargins/oxlint-config/compare/v0.1.0...v0.2.0) (2026-11-25)
 
 
