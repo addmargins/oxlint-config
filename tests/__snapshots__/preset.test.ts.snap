@@ -115,7 +115,6 @@ exports[`resolved config 1`] = `
     },
   ],
   "rules": {
-    "@nkzw/ensure-relay-types": "deny",
     "@nkzw/no-instanceof": "deny",
     "@nkzw/require-use-effect-arguments": "deny",
     "array-callback-return": "deny",
