@@ -13,12 +13,12 @@ If either fails, fix `src/index.ts` or stop and report. Running `-u` without rev
 
 The PR title sets the release version. Pick by what the snapshot diff does to users. Highest row wins.
 
-| Snapshot diff                                                      | Title                                 |
-| ------------------------------------------------------------------ | ------------------------------------- |
-| None                                                               | `fix(deps):`                          |
-| Nothing users see                                                  | `fix(deps):` + label `snapshot-patch` |
-| Fewer errors (rule off, option relaxed)                            | `feat(deps):`                         |
-| More errors (rule on, option tightened), renamed rule, raised peer | `feat(deps)!:`                        |
+| Snapshot diff                                                                 | Title                                 |
+| ----------------------------------------------------------------------------- | ------------------------------------- |
+| None                                                                          | `fix(deps):`                          |
+| Nothing users see                                                             | `fix(deps):` + label `snapshot-patch` |
+| Fewer errors (rule off, option relaxed)                                       | `feat(deps):`                         |
+| More errors (rule on, option tightened), renamed or removed rule, raised peer | `feat(deps)!:`                        |
 
 - Name the changed rules in the title.
 - oxlint-only bumps (`chore(deps-dev):`) release nothing. Keep the title.
