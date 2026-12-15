@@ -185,8 +185,8 @@ importers:
   .:
     dependencies:
       '@nkzw/oxlint-config':
-        specifier: 4.1.0
-        version: 4.1.0(eslint-plugin-perfectionist@5.14.0(eslint@10.15.0)(typescript@7.0.2))(eslint@10.15.0)(oxlint@1.97.0(vite-plus@1.7.0(@types/node@26.6.11)(@vitest/ui@5.1.0)(typescript@7.0.2)))(tsrs@7.1.0-rc.1)(vite-plus@1.7.0(@types/node@26.6.11)(@vitest/ui@5.1.0)(typescript@7.0.2))
+        specifier: 4.1.1
+        version: 4.1.1(eslint-plugin-perfectionist@5.14.0(eslint@10.15.0)(typescript@7.0.2))(eslint@10.15.0)(oxlint@1.97.0(vite-plus@1.7.0(@types/node@26.6.11)(@vitest/ui@5.1.0)(typescript@7.0.2)))(tsrs@7.1.0-rc.1)(vite-plus@1.7.0(@types/node@26.6.11)(@vitest/ui@5.1.0)(typescript@7.0.2))
     devDependencies:
       '@types/node':
         specifier: ^26.6.5
@@ -307,8 +307,8 @@ packages:
       eslint:
         optional: true
 
-  '@nkzw/oxlint-config@4.1.0':
-    resolution: {integrity: sha512-uFJxSqD8LPGe+uYVh+EC9BwndUGr3h7+aHQhKcdUANNSV4c1vvRoOqqHUTlML5RnHtvABtapW1ZyY4gkz6sKOA==}
+  '@nkzw/oxlint-config@4.1.1':
+    resolution: {integrity: sha512-cp1VXRXRU9vwqKx4IEzKE+7omnLLWVz3w/HwZWxmPaJYiflh496EVpX/lkVyuGk+QAlbmPV3nzyk0X3U0kDIvA==}
     peerDependencies:
       eslint-plugin-perfectionist: ^5.14.0
       oxlint: '>=1.94.0'
@@ -1955,7 +1955,7 @@ snapshots:
     optionalDependencies:
       eslint: 10.15.0
 
-  '@nkzw/oxlint-config@4.1.0(eslint-plugin-perfectionist@5.14.0(eslint@10.15.0)(typescript@7.0.2))(eslint@10.15.0)(oxlint@1.97.0(vite-plus@1.7.0(@types/node@26.6.11)(@vitest/ui@5.1.0)(typescript@7.0.2)))(tsrs@7.1.0-rc.1)(vite-plus@1.7.0(@types/node@26.6.11)(@vitest/ui@5.1.0)(typescript@7.0.2))':
+  '@nkzw/oxlint-config@4.1.1(eslint-plugin-perfectionist@5.14.0(eslint@10.15.0)(typescript@7.0.2))(eslint@10.15.0)(oxlint@1.97.0(vite-plus@1.7.0(@types/node@26.6.11)(@vitest/ui@5.1.0)(typescript@7.0.2)))(tsrs@7.1.0-rc.1)(vite-plus@1.7.0(@types/node@26.6.11)(@vitest/ui@5.1.0)(typescript@7.0.2))':
     dependencies:
       '@nkzw/eslint-plugin': 3.0.0(eslint@10.15.0)
       eslint-plugin-no-only-tests: 3.4.0
