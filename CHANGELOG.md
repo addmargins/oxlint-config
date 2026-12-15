@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.4.0](https://github.com/addmargins/oxlint-config/compare/v0.3.0...v0.4.0) (2026-12-15)
+
+
+### ⚠ BREAKING CHANGES
+
+* **deps:** bump @nkzw/oxlint-config to 4.1.1, tighten quality/no-unsafe-dictionary-type and quality/no-known-value-widening ([#18](https://github.com/addmargins/oxlint-config/issues/18))
+
+### Features
+
+* **deps:** bump @nkzw/oxlint-config to 4.1.1, tighten quality/no-unsafe-dictionary-type and quality/no-known-value-widening ([#18](https://github.com/addmargins/oxlint-config/issues/18)) ([589a8bf](https://github.com/addmargins/oxlint-config/commit/589a8bfab1895e46057ba6f8aee05b9787f31c8e))
+
 ## [0.3.0](https://github.com/addmargins/oxlint-config/compare/v0.2.0...v0.3.0) (2026-12-01)
 
 
